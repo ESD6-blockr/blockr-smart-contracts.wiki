@@ -5,7 +5,7 @@ Smart Contract implementation by Tom Valkenburg, Willem Stas, Rik van Maaren, Ru
 **This wiki includes:**
 * Conventions
 * Research
-* How-To extent our project
+* How-To extend our project
 * Why Typescript?
 * Group process
 
