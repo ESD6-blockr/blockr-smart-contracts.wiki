@@ -1,3 +1,4 @@
+## Smart contract creation flow visualisation
 ![](https://github.com/ESD6-blockr/blockr-smart-contracts/blob/master/wiki/ContractCreation.jpg)
 ## Uploading a file
 Every contract contains a reference to a file, that file can for example be an essay written by a student. This reference is created when uploading a file to IPFS, which will return the file hash that is used as the reference to the file. 
