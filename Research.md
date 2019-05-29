@@ -32,5 +32,3 @@ How can we create a Smart Contract Engine for the Blockr blockchain?
 
 ### Research methods
 Field, Library, Lab & Showroom
-
-### Conclusion
