@@ -1,4 +1,3 @@
-## Flow visualization
 ![](https://github.com/ESD6-blockr/blockr-smart-contracts/blob/master/wiki/methode_uitvoeren.jpeg)
 ## Gather all the information
 To execute a method you need four things. First you need the **contract ID** this comes in handy at the end when the contract is saved back in the blockchain by the validator. This ID is automatically given in the wallet. The second thing you need is the full **smart contract**. To get that contract you send the contract ID to the validator which returns the contract, more about that here: [Fetch contract details Flow](https://github.com/ESD6-blockr/blockr-smart-contracts/wiki/Fetch-contract-details-Flow). The third thing you need to specify is what **method** you actually want to call. In the wallet interface you can choose between existing methods that are relevant to you, so that’s made easy. And lastly you need the **parameters** that fit the given method.
