@@ -17,3 +17,4 @@ Which functionalist from existing smart contract engines could be used to best c
 Field, Library & Showroom
 
 ### Conclusion
+The only real requirement from Ordina was that the contract has to be reachable externally. This could be done easily by providing an API. This API has to be created by us as software developers. Creating the API is easier for us when working with an existing smart contract language like solidity. Solidity is quite like Java, a language that is familiar with us. This is a real advantage for us because we need to spent less time figuring out how to create the contact. Solidity also has great support for creating API's. Altogether we conclude Solidity is our best shot for creating smart contracts for Ordina with excellent API access.
