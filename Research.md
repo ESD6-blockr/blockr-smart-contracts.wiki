@@ -11,4 +11,6 @@ Een programmeertaal die kan worden omgezet naar bytecode, zodat deze op de block
 Een virtual machine die lokaal draait in de wallet, die de bytecode kan decode en dan de smart contract uitvoert. 
 Een front-end UI waarmee gebruikers smart contracts aan kunnen maken.
 
-samen
+doemaardave
+
+
