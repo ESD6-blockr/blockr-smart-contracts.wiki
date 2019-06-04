@@ -5,6 +5,7 @@ _**Tom Valkenburg, Willem Stas, Rik van Maaren, Ruud Schouten, Joel Castillo Gue
 - [Creating a new smart contract](Creating-a-new-smart-contract) 
 - [Executing a method](Executing-a-method) 
 - [Fetch contract details Flow](Fetch-contract-details-Flow)  
+- [JSON Format](JSON-Format)  
 - [Research](Research)  
 - [Typescript Smart Contract Conventions](Typescript-Smart-Contract-Conventions)  
 - [Why Typescript?](Why-Typescript%3F)  
