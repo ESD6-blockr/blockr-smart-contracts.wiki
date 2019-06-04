@@ -1,4 +1,5 @@
-Smart Contract implementation by Tom Valkenburg, Willem Stas, Rik van Maaren, Ruud Schouten, Joel Castillo Guerra, Thomas van Zadelhoff & Lorenso D'Agostino
+Smart Contract implementation by:  
+_**Tom Valkenburg, Willem Stas, Rik van Maaren, Ruud Schouten, Joel Castillo Guerra, Thomas van Zadelhoff & Lorenso D'Agostino**_
 
 ### Table of Contents  
 - [Creating a new smart contract](Creating-a-new-smart-contract) 
