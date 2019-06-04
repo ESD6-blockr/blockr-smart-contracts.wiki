@@ -12,7 +12,7 @@ To combine the efforts of the all groups (the refactor- and IPFS group) we decid
 
 ### Table of Contents  
 [Creating a new smart contract](Creating-a-new-smart-contract) 
-[Executing a method](Executing-a-method)
+[Executing a method](Executing-a-method) 
 [Fetch contract details Flow](Fetch-contract-details-Flow)  
 [Research](Research)  
 [Typescript Smart Contract Conventions](Typescript-Smart-Contract-Conventions)  
